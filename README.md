@@ -6,5 +6,6 @@ Focus areas & ongoing learning:
 - 💻 **Languages** — C, Python
 - 📚 **CS Foundations** — Data Structures & Algorithms, Systems & Networking
 
-### Notes
-- Organizing study notes and building small, practical projects along the way.
+### Projects
+
+- **[computer-network-labs](https://github.com/Osmantheus/computer-network-labs)** — Computer networking & security labs covering Cisco 3-router topology (RIPv2 & static routing), Wireshark protocol analysis (DNS / TCP / HTTP), and campus network monitoring architecture.
